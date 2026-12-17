@@ -101,3 +101,5 @@ npm install puppeteer
 
 👤 Автор:
 ShahZodik
+
+Скачать zip из Releases, распаковать и запустить exe из распакованной папки!
