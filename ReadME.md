@@ -83,10 +83,6 @@ input.Textinput-Control[name="a_n"]
 bash
 python main.py
 Сборка EXE:
-bash
-
-C:\Users\sodikov.sf\AppData\Roaming\Python\Python314\Scripts\pyinstaller --onefile --windowed --name "YandexBizMaster" --paths "C:\Users\sodikov.sf\AppData\Roaming\Python\Python314\site-packages" --hidden-import PyQt5 --hidden-import PyQt5.QtWidgets --hidden-import PyQt5.QtCore --hidden-import PyQt5.QtGui --hidden-import PyQt5.QtNetwork --hidden-import PyQt5.QtPrintSupport main.py
-
 Готовый EXE в папке dist/
 
 📦 Зависимости
